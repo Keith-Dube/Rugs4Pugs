@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home | Rugs for Pugs</title>
+  <link rel="stylesheet" href="../CSS/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo-and-name">
+        <img src="../Images/logo.jpg" alt="SPCA Logo" class="logo">
+        <div class="navbar-brand">Rugs for Pugs</div>
+      </div>
+      <ul class="navbar-nav">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li class="dropdown">
+          <a href="#get-involved">Get Involved</a>
+          <ul class="dropdown-menu">
+            <li><a href="#report">Report</a></li>
+            <li><a href="#adopt">Adopt</a></li>
+            <li><a href="#donate">Donate</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav> 
+
+  <main>
+    
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="../Videos/Hero-background.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+
+    <div class="hero-content">
+      <h1 class="hero-title">Protect. Rescue. Rehome.</h1>
+      <div class="hero-buttons">
+        <a href="#adopt" class="hero-btn adopt">Adopt Now</a>
+        <a href="#report" class="hero-btn report">Report Cruelty</a>
+        <a href="#donate" class="hero-btn donate">Donate</a>
+      </div>
+    </div>
+  </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-content">
+        <h1 class="about-header">Our Commitment to Animal Welfare</h1>
+        <p>
+          Since our founding, the SPCA has dedicated itself to rescuing and rehabilitating animals in need. Our mission is to promote compassion and prevent cruelty towards all animals through education, advocacy, and community engagement.
+        </p>
+        <a href="#" class="about-btn">Learn More</a>
+      </div>
+
+      <!-- Side Image -->
+      <div class="about-img">
+        <img src="../Images/Hero_background.jpg" alt="Kittens" width="500" height="500">
+      </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <h2 class="services-header">What We Do</h2>
+      <p class="services-intro">
+        Our services are at the heart of animal welfare in Makhanda. Here's how we help.
+      </p>
+
+      <div class="services-grid">
+        <!-- Animal Intake -->
+        <div class="service-card">
+          <img src="../Icons/intake-icon.png" alt="Animal Intake Icon" class="service-icon">
+          <h3 class="service-title">Animal Intake</h3>
+          <p>We receive rescued, stray, and surrendered animals to ensure they’re safe and cared for.</p>
+        </div>
+
+        <!-- Veterinary Services -->
+        <div class="service-card">
+          <img src="../Icons/vet-icon.png" alt="Veterinary Icon" class="service-icon">
+          <h3 class="service-title">Veterinary Services</h3>
+          <p>Our on-site veterinary team provides medical care, vaccinations, and treatment.</p>
+        </div>
+
+        <!-- Adoptions -->
+        <div class="service-card">
+          <img src="../Icons/adopt-icon.png" alt="Adoption Icon" class="service-icon">
+          <h3 class="service-title">Adoptions</h3>
+          <p>We match animals with loving homes through a transparent and caring adoption process.</p>
+        </div>
+
+        <!-- Cruelty Reports -->
+        <div class="service-card">
+          <img src="../Icons/report-icon.png" alt="Report Icon" class="service-icon">
+          <h3 class="service-title">Cruelty Reports</h3>
+          <p>Report abuse or neglect — our inspectors investigate and respond to protect animals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="cta-section">
+        <div class="cta-content">
+          <h2 class="cta-title">Make a Difference Today</h2>
+          <p class="cta-text">
+            Every action counts. Whether you adopt a pet, volunteer your time, or donate to support our mission—you are saving lives.
+          </p>
+          <div class="cta-buttons">
+            <a href="#adopt" class="cta-btn adopt">Adopt</a>
+            <a href="#volunteer" class="cta-btn volunteer">Volunteer</a>
+            <a href="#donate" class="cta-btn donate">Donate</a>
+          </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2>Contact Us</h2>
+          <p>If you have questions, concerns, or would like to get involved, we'd love to hear from you.</p>
+          <ul class="contact-details">
+            <li><strong>Address:</strong> 123 SPCA Lane, Makhanda, Eastern Cape</li>
+            <li><strong>Phone:</strong> +27 (0)46 123 4567</li>
+            <li><strong>Email:</strong> info@makhandaspca.org.za</li>
+            <li><strong>Hours:</strong> Mon - Fri, 9:00 AM - 4:00 PM</li>
+          </ul>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <input type="text" name="subject" placeholder="Subject" />
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Logo and Tagline -->
+      <div class="footer-branding">
+        <img src="../Images/logo.jpg" alt="SPCA Logo" class="footer-logo" />
+        <p class="tagline">Protecting Animals. Inspiring Compassion.</p>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#adopt">Adopt</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 123 SPCA Lane, Makhanda</li>
+          <li>📞 +27 (0)46 123 4567</li>
+          <li>✉️ info@makhandaspca.org.za</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="../Icons/facebook.svg" alt="Facebook" /></a>
+          <a href="#"><img src="../Icons/instagram.svg" alt="Instagram" /></a>
+          <a href="#"><img src="../Icons/x.svg" alt="X (Twitter)" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Makhanda SPCA. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
