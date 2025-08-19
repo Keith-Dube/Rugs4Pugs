@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sign Up Form</title>
+        <!-- <link rel="stylesheet" href="../CSS/index.css"> -->
+    </head>
+    <body>
+        <section class="login-section">
+            <div class="login-container">
+                <form action="../PHP/signUp.php" method="post" class="login-form">
+                    <h2>Sign Up</h2>
+                    <br>First Name: <input type="text" name="name" required>
+                    <br>Last Name: <input type="text" name="surname" required>
+                    <br>Contact Number: <input type="text" name="number" required>
+                    <br>Email: <input type="email" name="email" required>
+                    <br>Password: <input type="password" name="password" required>
+                    <br>
+                    <input type="submit" value="Sign Up" class="login-btn">
+                    <input type="reset" value="Reset" class="login-btn">
+                    <br>
+                    <br><a href="loginForm.html">Already have an account? Login here</a>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

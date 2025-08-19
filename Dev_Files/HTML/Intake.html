@@ -25,7 +25,7 @@
             <h2>Animal Intake & Registration</h2>
             <p>Use this form to register new stray, rescued, or surrendered animals.</p>
 
-            <form>
+            <form action = '..\PHP\intake.php' method = "post">
                 <!-- Animal Information -->
                 <fieldset>
                     <legend>Animal Information</legend>
@@ -65,97 +65,15 @@
                             <label for="weight">Weight (kg)</label>
                             <input type="number" id="weight" name="weight" step="0.1" min="0" placeholder="e.g., 15.5">
                         </div>
-                        <div class="full-width">
-                            <label for="health-status">Health Status (Initial)</label>
-                            <textarea id="health-status" name="health-status" rows="3" placeholder="Describe initial health condition"></textarea>
-                        </div>
-                    </div>
-                </fieldset>
-
-                <!-- Rescue Details -->
-                <fieldset>
-                    <legend>Rescue/Surrender Details</legend>
-                    <div class="grid">
-                        <div>
-                            <label for="rescue-date">Date of Intake</label>
-                            <input type="date" id="rescue-date" name="rescue-date">
-                        </div>
-                        <div>
-                            <label for="rescue-time">Time of Intake</label>
-                            <input type="time" id="rescue-time" name="rescue-time">
-                        </div>
-                        <div class="full-width">
-                            <label for="rescue-circumstances">Rescue/Surrender Circumstances</label>
-                            <textarea id="rescue-circumstances" name="rescue-circumstances" rows="3"></textarea>
-                        </div>
-                        <div class="full-width">
-                            <label for="rescue-location">Location Found/Surrendered</label>
-                            <input type="text" id="rescue-location" name="rescue-location">
-                        </div>
-                    </div>
-                </fieldset>
-
-                <!-- Kennel Allocation -->
-                <fieldset>
-                    <legend>Kennel Allocation</legend>
-                    <div class="grid">
-                        <div>
-                            <label for="kennel-type">Preferred Kennel Type</label>
-                            <select id="kennel-type" name="kennel-type">
-                                <option value="">Select Type</option>
-                                <option value="dog">Dog Kennel</option>
-                                <option value="cat">Cat Enclosure</option>
-                                <option value="isolation">Isolation Bay</option>
-                                <option value="special">Special Needs</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="available-kennel">Assign to Available Kennel</label>
-                            <select id="available-kennel" name="available-kennel">
-                                <option value="">Loading available kennels...</option>
-                                <option value="K001">K001 (Dog, Large, Capacity: 1)</option>
-                                <option value="K002">K002 (Dog, Medium, Capacity: 2)</option>
-                                <option value="C005">C005 (Cat, Standard, Capacity: 4)</option>
-                            </select>
-                        </div>
-                        <p class="note">Note: Kennel availability is filtered by species, size, and remaining capacity.</p>
                     </div>
                 </fieldset>
 
                 <!-- Buttons -->
                 <div class="form-actions">
-                    <button type="submit" class="btn success">Register Animal</button>
+                    <button type="submit" class="btn success">Next</button>
                     <button type="reset" class="btn danger">Clear Form</button>
                 </div>
             </form>
-
-            <!-- Recently Registered Animals -->
-            <div class="recent">
-                <h3>Recently Registered Animals</h3>
-                <div class="animal-cards">
-                    <div class="animal-card">
-                        <img src="https://placehold.co/60x60/CE93D8/FFF?text=IMG" alt="Animal Placeholder">
-                        <div>
-                            <p>Sparky (Dog)</p>
-                            <small>Kennel: K001 | Intake: 2025-06-17</small>
-                        </div>
-                    </div>
-                    <div class="animal-card">
-                        <img src="https://placehold.co/60x60/B39DDB/FFF?text=IMG" alt="Animal Placeholder">
-                        <div>
-                            <p>Whiskers (Cat)</p>
-                            <small>Kennel: C005 | Intake: 2025-06-16</small>
-                        </div>
-                    </div>
-                    <div class="animal-card">
-                        <img src="https://placehold.co/60x60/90CAF9/FFF?text=IMG" alt="Animal Placeholder">
-                        <div>
-                            <p>Chirpy (Bird)</p>
-                            <small>Kennel: A002 | Intake: 2025-06-15</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </section>
     </main>
 

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Donation Form</title>
+        <!-- <link rel="stylesheet" href="../CSS/index.css"> -->
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-container">
+            <div class="logo-and-name">
+                <img src="../Images/logo.jpg" alt="SPCA Logo" class="logo">
+                <div class="navbar-brand">Rugs for Pugs</div>
+            </div>
+            <ul class="navbar-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li class="dropdown">
+                <a href="#get-involved">Get Involved</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#report">Report</a></li>
+                    <li><a href="#adopt">Adopt</a></li>
+                    <li><a href="donationForm.html">Donate</a></li>
+                </ul>
+                </li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            </div>
+        </nav>
+
+        <main>
+            <section id="donate" id="donation-section">
+                <form action="../PHP/donation.php" method="POST" id="donation-form">
+                    <h1>Make a Donation</h1>
+                    <table id="donation-table">
+                        <tr>
+                            <td colspan="2">
+                                <p>Your generous donation helps us provide care and shelter for animals in need.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <p>Please fill out the form below to make a donation.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Username:</td>
+                            <td><input type="text" id="username" name="username" required></td>
+                        </tr>
+                        <tr>
+                            <td>Amount:</td>
+                            <td><input type="number" step="0.01" min="0" id="amount" name="amount" required></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <input type="submit" value="Donate" id="donate-btn">
+                            </td>
+                        </tr>
+                    </table>
+                    </form>
+                
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+            <!-- Logo and Tagline -->
+            <div class="footer-branding">
+                <img src="../Images/logo.jpg" alt="SPCA Logo" class="footer-logo" />
+                <p class="tagline">Protecting Animals. Inspiring Compassion.</p>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#adopt">Adopt</a></li>
+                <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                <li>📍 123 SPCA Lane, Makhanda</li>
+                <li>📞 +27 (0)46 123 4567</li>
+                <li>✉️ info@makhandaspca.org.za</li>
+                </ul>
+            </div>
+
+            <!-- Social Media -->
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                <a href="#"><img src="../Icons/facebook.svg" alt="Facebook" /></a>
+                <a href="#"><img src="../Icons/instagram.svg" alt="Instagram" /></a>
+                <a href="#"><img src="../Icons/x.svg" alt="X (Twitter)" /></a>
+                </div>
+            </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Makhanda SPCA. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>
