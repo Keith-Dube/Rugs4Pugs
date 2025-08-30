@@ -260,6 +260,10 @@ body {
   justify-items: center;
 }
 
+.services-grid a{
+  text-decoration: none;
+}
+
 .service-card {
   background-color: white;
   padding: 2rem;

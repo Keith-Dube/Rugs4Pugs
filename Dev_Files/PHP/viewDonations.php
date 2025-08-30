@@ -1,3 +1,12 @@
+<?php
+    session_start();
+    if (!(isset($_SESSION['username']) && $_SESSION['role'] == 'Admin')) {
+        header("Location: ../HTML/loginForm.php");
+        exit();
+    } 
+    include '../PHP/connection.php';
+?>
+
 <!DOCTYPE html>
 <html>
     <head>

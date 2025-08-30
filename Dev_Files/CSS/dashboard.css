@@ -1,0 +1,112 @@
+:root {
+  --primary-color: #4169E1;
+  --secondary-color: #FCA311;
+  --light-bg: #ffffff;
+  --dark-bg: #000000;
+  --neutral: #E5E5E5;
+  --text-color: #333;
+  --nav-text: #ffffff;
+}
+
+/* Page Formatting*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background:var(--primary-color); 
+  color: var(--light-bg);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0;
+}
+
+.sidebar-logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+}
+
+.sidebar nav ul li {
+  margin: 15px 0;
+}
+
+.sidebar nav ul li a {
+  color: var(--light-bg);
+  text-decoration: none;
+  padding: 10px 20px;
+  display: block;
+  transition: background 0.3s;
+}
+
+.sidebar nav ul li a:hover {
+  background: var(--secondary-color); /* Dark Tangerine */
+  border-radius: 5px;
+  color: var(--dark-bg);
+}
+
+.sidebar div img{
+    width: 80px;
+    height: 80px;
+}
+
+/* Main Content */
+.main {
+  margin-left: 250px;
+  padding: 20px;
+  width: calc(100% - 250px);
+}
+
+.admin-header h1 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+/* Info Cards */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.info-card {
+  background: var(--light-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.info-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.info-card p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.current-user{
+    display: flex;
+    gap: 0.75rem;
+}

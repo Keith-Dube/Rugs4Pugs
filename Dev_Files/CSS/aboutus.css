@@ -16,7 +16,7 @@
 }
 
 body {
-  background-color: var(--light-bg);
+  background-color: var(--neutral);
   color: var(--text-color);
   line-height: 1.6;
 }
@@ -145,26 +145,34 @@ body {
   color: #4169E1;
 }
 
+body h3{
+  color: #4169E1;
+}
+
 .funText{
   background-color: #E5E5E5;
-  width: 800px;
+  background-size: auto;
+  border-radius: 8px;
+  width: auto;
   border: 10px;
-  padding: 10px;
   margin: 10px;
+  padding: 5px;
 }
 
 .textCon{
   flex: 1;
   background-color: #E5E5E5;
+  background-size: auto;
   color: #000000;
   display: flex;
-  justify-content: center;
-  padding: 2rem;
+  justify-content: flex-start;
+  align-items: flex-start;
   flex-direction: column;
+  border-radius: 8px;
+  padding: 5px;
+
 }
 /*textbox background*/
-
-
 
 .text-image-Con {
     display: flex;
@@ -191,29 +199,21 @@ body {
 /*wrapping the image*/
 .pair {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
     flex-wrap: wrap;
     gap: 20px;
     align-items: stretch;
-    margin-bottom: 30px;
 }
 
 .pair .textCon {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
     background-color: #E5E5E5;
+    background-size: auto;
     padding: 2rem;
 }
 
-.pair .image1Con {
-    flex: 1;
-    display: flex;
-    align-items: stretch;
-}
 /*imag limits*/
 .pair img {
-    width: 50%;
     height: auto;
     border-radius: 8px;
 }

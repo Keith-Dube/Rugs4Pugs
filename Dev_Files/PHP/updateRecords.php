@@ -1,5 +1,10 @@
 <?php 
-    include 'connection.php';
+    session_start();
+    if (!(isset($_SESSION['username']) && $_SESSION['role'] == 'Admin')) {
+        header("Location: ../HTML/loginForm.php");
+        exit();
+    } 
+    include '../PHP/connection.php';
 
     $id = $_GET['AnimalID'];
     $query = "SELECT * FROM animal WHERE AnimalID = '$id'";

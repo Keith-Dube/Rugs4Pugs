@@ -25,9 +25,14 @@ body {
 /* Navbar */
 /* Navigation bar base styling */
 .navbar {
-  background-color: #4169E1; /* Royal Blue */
+  background-color: transparent; 
   padding: 1rem 2rem;
-  color: white;
+  color: var(--nav-text);
+  position: absolute;
+  z-index: 200;
+  width: 100%;
+  left: 0;
+  top: 0;
 }
 
 .nav-container {
@@ -35,12 +40,14 @@ body {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  width: 100%;
 }
 
 .logo-and-name {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex: 0 0 auto;
 }
 
 .logo {
@@ -62,6 +69,7 @@ body {
   align-items: center;
   margin: 0;
   padding: 0;
+  margin-left: auto; /* Push nav items to far right */
 }
 
 .navbar-nav li {
@@ -70,15 +78,16 @@ body {
 
 .navbar-nav a {
   text-decoration: none;
-  color: white;
+  color: var(--nav-text);
   font-weight: 500;
+  font-size: larger;
   padding: 0.5rem 0.75rem;
   transition: background 0.3s;
 }
 
 .navbar-nav a:hover {
-  background-color: #2f4bb6;
-  border-radius: 6px;
+  transform: scale(1.05);
+  color: var(--nav-text);
 }
 
 /* Dropdown */
@@ -90,13 +99,13 @@ body {
   list-style: none;
   display: none;
   position: absolute;
-  background-color: #496bf1;
   top: 100%;
   left: 0;
   min-width: 160px;
   border-radius: 0 0 6px 6px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   z-index: 1000;
+  background-color: var(--light-bg);
 }
 
 .dropdown-menu li {
@@ -104,14 +113,15 @@ body {
 }
 
 .dropdown-menu a {
-  color: white;
+  color: var(--text-color);
   padding: 0.75rem 1rem;
   display: block;
 }
 
 .dropdown-menu a:hover {
-  background-color: #f0f0f0;
+  color: black;
 }
+
 
 /* Hero */
 .hero-section {

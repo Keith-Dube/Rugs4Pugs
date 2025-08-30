@@ -141,6 +141,26 @@ body {
   color: white;
 }
 
+h2{
+  color: #4169E1;
+}
+
+/*content align*/
+.items{
+  flex: 1;
+  width: 20%;
+  padding: 5rem;
+  justify-content: center;
+}
+
+.Cruel{
+   display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+    margin-bottom: 30px;
+}
+
 /*datebox*/
 input[type=date]{
   width: auto;
@@ -162,7 +182,7 @@ input[type=time]{
 
 /*textarea*/
 textarea{
-  width: 100%;
+  width: auto;
   height: 150px;
   padding: 12px 20px;
   box-sizing: border-box;
@@ -171,6 +191,16 @@ textarea{
   background-color: #f8f8f8;
   resize: none;
 }
+
+/*file button*/
+.button-file{
+   font-size: 16px;
+  color: #333;
+  border: 2px solid #ccc;
+  padding: 6px;
+  border-radius: 8px;
+}
+
 /* report button*/
 input[type=button]{
   margin: 0 1rem;

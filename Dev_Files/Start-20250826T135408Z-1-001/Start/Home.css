@@ -1,0 +1,47 @@
+body{
+    margin:0px;
+}
+
+#heading{
+    text-align: center; /* Center the heading */
+    font-family: 'Germania One', cursive;
+    font-size: 20px;
+}
+
+nav{
+    background-color: gold;
+    border-radius: 50px;  
+    text-align: center; /* Center the navigation */
+    box-shadow: 5px 5px 5px 5px silver;
+}
+
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: inline-block; /* Ensures the nav list stays horizontal and centered */
+}
+
+nav li{
+    display: inline; /* Makes list items horizontal */
+}
+
+nav a{
+    display: inline-block; /* Keeps items inline */
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    font-style: oblique;
+}
+
+nav a:hover{
+    background-color: white;
+    color: gold;
+    transform: scale(1.1); /* Slight scale to make hover feel smooth */
+}

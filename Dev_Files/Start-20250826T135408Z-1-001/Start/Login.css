@@ -1,0 +1,130 @@
+body {
+    background: url('pexels-lilartsy-1213447.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Login {
+    display: flex; /* Use flexbox to create two columns */
+    width: 80%;
+    max-width: 1200px;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    color: white;
+}
+
+form {
+    border-radius: 10px;
+    max-width: 400px;
+    padding: 20px;
+    border: 1px solid #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: 20px;
+}
+
+input {
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #ffffff;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+button {
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ffffff;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    background-color: rgb(255, 183, 15);
+    color: white;
+}
+
+button:hover {
+    opacity: 0.7;
+    transform: scale(0.9);
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+label[for="remember"] {
+    display: flex;
+    align-items: center;
+}
+
+label[for="signup"] {
+    color: white;
+}
+
+label[for="signup"] a {
+    color: white;
+    text-decoration: none;
+}
+
+label[for="signup"] a:hover {
+    text-decoration: underline;
+}
+
+h2, label {
+    color: white;
+}
+
+.welcome {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.welcome-text {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: rgb(255, 183, 15);
+    white-space: pre-wrap;
+}
+
+hr {
+    position: relative;
+    border: none;
+    border-top: 1px solid white;
+    text-align: center;
+    margin: 20px 0;
+}
+
+#icons {
+    display: flex; /* Use flexbox to align icons horizontally */
+    justify-content: center; /* Aligns icons horizontally */
+    list-style-type: none; /* Removes list bullet points */
+    padding: 5px;
+    margin: 20px 0; /* Adds some space between hr and icons */
+}
+
+#icons li {
+    margin: 0 10px; /* Adds space between the icons */
+}
+
+#icons li a img {
+    width: 40px; /* Set a fixed width for the icons */
+    height: 40px; /* Set a fixed height for the icons */
+    transition: transform 0.3s ease; /* Adds hover effect for scaling */
+}
+
+#icons li a img:hover {
+    transform: scale(1.2); /* Scales up the icon on hover */
+}
+

@@ -13,22 +13,24 @@
   <nav class="navbar">
     <div class="nav-container">
       <div class="logo-and-name">
-        <img src="../Images/Logo No Background.png" alt="SPCA Logo" class="logo">
+        <img src="../Images/Black Logo.PNG" alt="SPCA Logo" class="logo">
         <div class="navbar-brand">Rugs for Pugs</div>
       </div>
       <ul class="navbar-nav">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About Us</a></li>
+        <!-- <li><a href="#hero">Home</a></li> -->
+        <li><a href="About.html">About Us</a></li>
         <li><a href="#services">Services</a></li>
         <li class="dropdown">
           <a href="#get-involved">Get Involved</a>
           <ul class="dropdown-menu">
             <li><a href="#report">Report</a></li>
-            <li><a href="#adopt">Adopt</a></li>
-            <li><a href="#donate">Donate</a></li>
+            <li><a href="loginForm.php?action=a">Adopt</a></li>
+            <li><a href="loginForm.php?action=d">Donate</a></li>
+            <li><a href="../HTML/communityEngagement(client).html#contact-us">Volunteer</a></li>
           </ul>
         </li>
         <li><a href="#contact">Contact Us</a></li>
+        <li><a href="loginForm.php?action=l" >Login</a></li>
       </ul>
     </div>
   </nav> 
@@ -49,7 +51,7 @@
       <div class="hero-buttons">
         <a href="#adopt" class="hero-btn adopt">Adopt Now</a>
         <a href="#report" class="hero-btn report">Report Cruelty</a>
-        <a href="#donate" class="hero-btn donate">Donate</a>
+        <a href="loginForm.php?action=d" class="hero-btn donate">Donate</a>
       </div>
     </div>
   </section>
@@ -80,11 +82,13 @@
 
       <div class="services-grid">
         <!-- Animal Intake -->
-        <div class="service-card">
-          <img src="../Icons/intake-icon.png" alt="Animal Intake Icon" class="service-icon">
-          <h3 class="service-title">Animal Intake</h3>
-          <p>We receive rescued, stray, and surrendered animals to ensure they’re safe and cared for.</p>
-        </div>
+        <a href="../HTML/animalIntake(client).html">
+          <div class="service-card">
+            <img src="../Icons/intake-icon.png" alt="Animal Intake Icon" class="service-icon">
+            <h3 class="service-title">Animal Intake</h3>
+            <p>We receive rescued, stray, and surrendered animals to ensure they’re safe and cared for.</p>
+          </div>
+        </a>
 
         <!-- Veterinary Services -->
         <div class="service-card">
@@ -119,7 +123,7 @@
           <div class="cta-buttons">
             <a href="#adopt" class="cta-btn adopt">Adopt</a>
             <a href="#volunteer" class="cta-btn volunteer">Volunteer</a>
-            <a href="#donate" class="cta-btn donate">Donate</a>
+            <a href="loginForm.php?action=d" class="cta-btn donate">Donate</a>
           </div>
         </div>
     </section>

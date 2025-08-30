@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Registration</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="container">
+            <h1>Makhanda SPCA</h1>
+            <ul>
+                <li><a href="AdminIndex.html">Dashboard</a></li>
+                <li><a href="Intake.html" class="active">Animal Intake</a></li>
+                <li><a href="#">Adoptions</a></li> <!--view adoptions-->
+                <li><a href="#">Reports</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="register-staff">
+            <h2>Staff Member Registration</h2>
+            <p>Use this form to register new staff members. </p>
+
+            <form action = '..\PHP\registerStaff.php' method = "post">
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div class="grid">
+                        <div>
+                            <label for="name">Name </label>
+                            <input type="text" id="name" name="name">
+                        </div>
+                        <div>
+                            <label for="surname">Surname</label>
+                            <input type="text" id="surname" name="surname">
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="text" id="email" name="email">
+                        </div>
+                        <div>
+                            <label for="phone">Phone Number</label>
+                            <input type="text" id="phone" name="phone">
+                        </div>
+                        <div>
+                            <label for="role">Role</label>
+                            <select id="role" name="role">
+                                <option value="">Select Role</option>
+                                <option value="admin">Admin</option>
+                                <option value="vet">Veterinarian</option>
+                                <option value="volunteer">Volunteer</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn success">Register</button>
+                    <button type="reset" class="btn danger">Clear Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Makhanda SPCA. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

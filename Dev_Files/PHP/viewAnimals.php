@@ -61,7 +61,8 @@
             <br><a href = \"viewAnimals.php\"><button>View Animals</button></a><br>
             <br><a href = \"../HTML/searchAnimal.html\"><button>Search Animal</button></a><br>
             <br><a href = \"viewDonations.php\"><button>View Donations</button></a><br>
-            <br><a href = \"viewArchive.php\"><button>View Archives</button></a>";
+            <br><a href = \"viewArchive.php\"><button>View Archives</button></a><br>
+            <br><a href = \"viewLogs.php\"><button>View Logs</button></a>";
         ?>
     </table>
 </body>

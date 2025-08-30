@@ -1,5 +1,6 @@
 <?php
     require("connection.php");
+    session_start();
     $not_id = $_GET['not_id'];
     $query = "SELECT * FROM notification WHERE NotificationID = {$not_id}";
     $res = $conn->query($query);
@@ -37,12 +38,15 @@
                 break;
 
         }
+        //depending on the type, display the "from" part
         echo "<h2>{$row['Title']}</h2><br><br>
+        <h3>{$row['Date']}</h3><br><br>
         <p>{$row['Message']}</p><br><br>
         <h3>From: {$row['Sender']}</h3><br><br>
         <p>{$lnk}</p>";
         //echo links to go back to admin index etc
-
+        //check what user type in session is to display relevant links
+        /*
         echo "<br><a href = \"../HTML/Intake.html\"><button>Add an animal</button></a><br>
             <br><a href = \"../HTML/registerStaff.html\"><button>Add a staff member</button></a><br>
             <br><a href = \"notifications.php\"><button>View Notifications</button></a><br>
@@ -50,6 +54,8 @@
             <br><a href = \"../HTML/searchAnimal.html\"><button>Search Animal</button></a><br>
             <br><a href = \"viewDonations.php\"><button>View Donations</button></a><br>
             <br><a href = \"viewArchive.php\"><button>View Archives</button></a>";
+
+        */
     }
 
 

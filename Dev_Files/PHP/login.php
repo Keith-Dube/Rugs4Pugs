@@ -1,59 +1,69 @@
 <?php
     include 'connection.php';
+    session_start();
 
-    $username = $_POST['username'];
+    $username = $_POST['username'];     //login with id or email
     $password = $_POST['password'];
+    $action = $_GET['action'];
 
-    switch (substr($username, 0, 3)) {
-        case 'ADM' :
-            $role = 'admin';
-            $sql = "SELECT * FROM adminstaff WHERE AdminID = '$username'";
-        case 'VOL':
-            $role = 'volunteer';
-            $sql = "SELECT * FROM volunteers WHERE VolunteerID = '$username'";
-        case 'VET':
-            $role = 'veterinarian';
-            $sql = "SELECT * FROM veterinarian WHERE VetID = '$username'";
-        default
-            $role = 'client';
-            $sql = "SELECT * FROM client WHERE ClientID = '$username'";
-    }
+    $sql = "SELECT * FROM user WHERE UserID = '$username' OR email = '$username'";
 
     $result = $conn->query($sql);
     if ($result->num_rows > 0) {
         $row = $result->fetch_assoc();
-        if (password_verify($password, $row['Password'])) {
+        if (password_verify($password, $row['password'])) {
             session_start();
-            $_SESSION['username'] = $username;
-            $_SESSION['role'] = $role;
-            switch ($role) {
-                case 'admin':
-                    header("Location: AdminIndex.html");
+            // Munashe: Added user logs
+            $logsql = "INSERT INTO userlogs (UserID, Timestamp)
+                       VALUES ('{$row['UserID']}', NOW())";
+            $conn->query($logsql);
+
+            $_SESSION['username'] = $row['UserID'];
+            $_SESSION['role'] = $row['Role'];
+            $_SESSION['name'] = $row['Name'];
+            $_SESSION['surname'] = $row['Surname'];
+            switch ($row['Role']) {
+                case 'Admin':
+                    header("Location: AdminIndex.php");
                     echo "<script>alert('Login successful.');</script>";
                     exit();
                     break;
-                case 'volunteer':
+                case 'Volunteer':
                     echo "<script>alert('Login successful.');</script>";
                     exit();
                     break;
-                case 'veterinarian':
+                case 'Veterinarian':
                     echo "<script>alert('Login successful.');</script>";
                     exit();
                     break;
-                case 'client':
-                    // header("Location: clientDashboard.php");
-                    echo "<script>alert('Login successful.');</script>";
+                case 'Client':
+                    // For flow of events:
+                   // header("Location: ../HTML/index (logged in).php");
+                    switch ($action) {
+                        case 'a':
+                            // Adopt
+                            break;
+                        case 'd':
+                            // Donate
+                            header("Location: FundRaising.php");
+                            break;
+                        default:
+                            // Log in to dash board
+                            header("Location: ../HTML/index (logged in).php");
+                            break;
+                    }
+                    // echo "<script>alert('Login successful.');</script>";
+                    // For testing purposes only
+                    // header("Location: Fundraising.php");
                     exit();
                     break;
             }
         } else {
-            // header("Location: ../HTML/loginForm.html");
-            echo "<script>alert('Incorrect password.');</script>";
+            header("Location: ../HTML/loginForm.php?action=$action&error=Incorrect+password");
             exit();
         }
     } else {
-        // header("Location: ../HTML/loginForm.html");
-        echo "<script>alert('Username does not exist.');</script>";
+        header("Location: ../HTML/loginForm.php?action=$action&error=Username+or+email+does+not+exist");
         exit();
     }
     $conn->close();

@@ -1,4 +1,14 @@
 
+:root {
+  --primary-color: #4169E1;
+  --secondary-color: #FCA311;
+  --light-bg: #ffffff;
+  --dark-bg: #000000;
+  --neutral: #E5E5E5;
+  --text-color: #333;
+  --nav-text: #ffffff;
+}
+
 /* Page Formatting*/
 * {
   margin: 0;
@@ -7,10 +17,23 @@
   font-family: 'Segoe UI', sans-serif;
 }
 
+body {
+  background-color: var(--light-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Navbar */
+/* Navigation bar base styling */
 .navbar {
-  background-color: #4169E1; /* Royal Blue */
+  background-color: transparent; 
   padding: 1rem 2rem;
-  color: white;
+  color: var(--nav-text);
+  position: absolute;
+  z-index: 200;
+  width: 100%;
+  left: 0;
+  top: 0;
 }
 
 .nav-container {
@@ -18,12 +41,14 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  width: 100%;
 }
 
 .logo-and-name {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex: 0 0 auto;
 }
 
 .logo {
@@ -45,6 +70,7 @@
   align-items: center;
   margin: 0;
   padding: 0;
+  margin-left: auto; /* Push nav items to far right */
 }
 
 .navbar-nav li {
@@ -53,15 +79,16 @@
 
 .navbar-nav a {
   text-decoration: none;
-  color: white;
+  color: var(--nav-text);
   font-weight: 500;
+  font-size: larger;
   padding: 0.5rem 0.75rem;
   transition: background 0.3s;
 }
 
 .navbar-nav a:hover {
-  background-color: #2f4bb6;
-  border-radius: 6px;
+  transform: scale(1.05);
+  color: var(--nav-text);
 }
 
 /* Dropdown */
@@ -73,13 +100,13 @@
   list-style: none;
   display: none;
   position: absolute;
-  background-color: #496bf1;
   top: 100%;
   left: 0;
   min-width: 160px;
   border-radius: 0 0 6px 6px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   z-index: 1000;
+  background-color: var(--light-bg);
 }
 
 .dropdown-menu li {
@@ -87,27 +114,27 @@
 }
 
 .dropdown-menu a {
-  color: white;
+  color: var(--text-color);
   padding: 0.75rem 1rem;
   display: block;
 }
 
 .dropdown-menu a:hover {
- background-color: #2f4bb6;
+  color: black;
 }
 
 .hero-section {
   position: relative;
-  height: 95vh;
+  height: 100vh;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
 
-    background-image: url("../Images/medical_cover.jpg");
-    background-size: cover;        
-    background-repeat: no-repeat;  
-    background-position: center;   
+  background-image: url("../Images/medical_cover.jpg");
+  background-size: cover;        
+  background-repeat: no-repeat;  
+  background-position: center;   
 }
 
 .hero-title {
