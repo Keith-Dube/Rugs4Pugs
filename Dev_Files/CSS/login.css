@@ -16,7 +16,7 @@
 }
 /*body*/
 body {
-    background: url('/Images/login_background.jpg');
+   /* background: url('/Images/login_background.jpg');*/
     background-size: cover;
     background-position: center;
     margin: 0;
@@ -30,11 +30,12 @@ body {
 .background{
     background-color: #4169E1;
     background-size: 20rem;
+    align-items: center;
 }
 
 #Login {
     display: flex; /* Use flexbox to create two columns */
-    width: 80%;
+    width: 40%;
     max-width: 1200px;
 }
 
@@ -42,13 +43,18 @@ body {
     flex: 1;
     padding: 20px;
     color: #4169E1;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .Login-form {
     border-radius: 10px;
     max-width: 400px;
     padding: 20px;
-    border: 1px solid grey;
+    border: 2px solid grey;
     background-color: rgba(255, 255, 255, 0.1);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     margin-left: 20px;
@@ -61,7 +67,7 @@ body {
 .Login-form a:link, a:visited{
     background-color: #FCA311;
     color: white;
-    border: 1px;
+    border: 2px;
     padding: 10px 20px;
     text-align: center;
     text-decoration: none;
@@ -81,7 +87,7 @@ input {
     padding: 10px;
     margin: 5px 0;
     box-sizing: border-box;
-    border: 1px ;
+    border: 1px solid greyS;
     background-color: rgba(255, 255, 255, 0.8);
 }
 
@@ -100,6 +106,16 @@ button {
 button:hover {
     opacity: 0.7;
     transform: scale(0.9);
+}
+
+select {
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid grey;
+    background-color: rgba(255, 255, 255, 0.8);
 }
 
 .form-footer {
@@ -132,30 +148,18 @@ h2, label {
 
 .welcome {
     font-size: 2rem;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
+    justify-content: center;
 }
 
-.welcome-text {
-    font-size: 1.2rem;
-    margin-bottom: 20px;
-    color: rgb(255, 183, 15);
-    white-space: pre-wrap;
-}
-
-hr {
-    position: relative;
-    border: none;
-    border-top: 1px solid white;
-    text-align: center;
-    margin: 20px 0;
-}
 
 #icons {
     display: flex; /* Use flexbox to align icons horizontally */
     justify-content: center; /* Aligns icons horizontally */
     list-style-type: none; /* Removes list bullet points */
     padding: 5px;
-    margin: 20px 0; /* Adds some space between hr and icons */
+    margin-top: 10px;
+
 }
 
 #icons li {

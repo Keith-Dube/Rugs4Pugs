@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruelty Reporting | Rugs For Pugs</title>
+    <link rel="stylesheet" href="../CSS/Cruel.css">
+    <link rel="icon" href="../Images/White Logo.PNG" type="image/x-icon">
+</head>
+<body>
+        <!--Nav Bar-->
+        <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-and-name">
+                <div class="logo">
+                    <img  src="../Images/Orange Logo.PNG" alt="SPCA Logo" class="logo-img">
+                </div>
+                <div class="navbar-brand">Rugs4Pugs</div>
+            </div>
+            
+            <ul class="navbar-nav">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li class="dropdown">
+                    <a href="#">Get Involved</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="CrueltyReportingClient.html">Report Cruelty</a></li>
+                        <li><a href="Animals.php">Adopt an Animal</a></li>
+                        <li><a href="loginForm.php?action=d">Donate</a></li>
+                        <li><a href="communityEngagement(client).php#volunteer-application">Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            
+            <div class="auth-buttons">
+                <a href="../FE/loginForm.php" style="text-decoration: none;"   class="btn btn-outline">Login / Register</a>
+            </div>
+        </div>
+    </nav>
+        <!--cruel man Overview-->
+        <section class="hero-section">
+            <h1 class="hero-title">Cruelty Reporting</h1>
+            <div class="hero-overlay"></div>
+        </section>
+        <br>
+<section class="Cruel">
+    <article class="items">
+        <h2>Reporting Abuse</h2>
+        <p>Every report of abuse gives an animal a chance at a new life.<br> 
+            By speaking up, you help us intervene, rescue them from neglect or cruelty,
+            and provide the care they need to recover.<br>
+            From there, we work to place them in safe and loving homes where they can truly thrive.<br>
+            Your action can break the cycle of suffering.<br> 
+           <strong> Do not stay silent</strong>. Report abuse and help us create a kinder, safer world for animals.</p>
+        <br>
+        <h2>How reports are handled</h2>
+        <p>
+            As soon as we get the cruelty report, we log it into our system and act immediately by assigning a team to handle the report.<br>
+            This team will analyse the given evidence and prepare to visit the site where the cruelty was reported.<br>
+            If the situation is severe, the Makhanda police authorities will be contacted to join the selected team to visit the site.
+        </p>
+    </article>
+
+    <article class="volunteer-form">
+        <form action="../BE/reportCruelty.php" method="post" enctype="multipart/form-data">
+            <ul class="v-form">
+                <li>
+                    <label>Date of incident</label><br>
+                    <input type="date" name="Date" id="Date" placeholder="Date of Incident"><br>
+                </li>
+                <li>
+                    <label>Time of incident</label><br>
+                    <input type="time" name="Time" id="Time" placeholder="13:30"><br>
+                </li>
+                <li>
+                    <label>Description of incident</label><br>
+                    <textarea id="Description" name="Description" rows="14" cols="50" placeholder="Name the location and what you saw."></textarea><br>
+                </li>
+                <li>
+                    <select name="Severity" id="Severity">
+                        <option value="Mild">Mild</option>
+                        <option value="Moderate">Moderate</option>
+                        <option value="Critical">Critical</option>
+                    </select><br>
+                </li>
+                <li>
+                    <label>Evidence of incident</label><br>
+                    <input class="button-file" type="file" id="Evidence" name="picture"><br><br>
+                </li>
+                <li>
+                    <input class="button" type="submit" name="submit" value="Report Cruelty">
+
+                </li>
+            </ul>
+        </form>
+    </article>
+</section>
+<footer class="footer">
+        <div class="footer-container">
+        <!-- Logo and Tagline -->
+        <div class="footer-branding">
+            <img src="../Images/White Logo.PNG" alt="../Images/Black Logo.PNG" class="footer-logo" />
+            <p class="tagline">Protecting Animals. Inspiring Compassion.</p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="footer-nav">
+            <h4>Quick Links</h4>
+            <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.php#services">Services</a></li>
+            <li><a href="Contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-involved">
+            <h4>Get Involved</h4>
+            <ul>
+                <li><a href="loginForm.php?action=d">Donate</a></li>
+                <li><a href="#">Report Cruelty</a></li>
+                <li><a href="Animals.php">Adopt an Animal</a></li>
+                <li><a href="communityEngagement(client).php#contact-us">Apply to Volunteer</a></li>            
+            </ul>
+
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <ul>
+            <li>📍 123 SPCA Lane, Makhanda</li>
+            <li>📞 +27 (0)46 123 4567</li>
+            <li>✉️ info@makhandaspca.org.za</li>
+            </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+            <a href="#"><img src="../Images/facebook.png"/></a>
+            <a href="#"><img src="../Images/insta.png"/></a>
+            <a href="#"><img src="../Images/twitter.png"/></a>
+            </div>
+        </div>
+        </div>
+
+        <div class="footer-bottom">
+        <p>&copy; 2025 Makhanda SPCA. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Animal Intake</title>
+         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">      
+        <meta name="description" content="Brief description of the page">
+        <link rel="stylesheet" href="../../CSS/animalIntake(client).css">
+        <link rel="icon" href="../../Images/White Logo.PNG" type="image/x-icon">
+    </head>
+    <body>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo-and-name">
+                    <div class="logo">
+                        <img  src="../../Images/Orange Logo.PNG" alt="SPCA Logo" class="logo-img">
+                    </div>
+                    <div class="navbar-brand">Rugs4Pugs</div>
+                </div>
+                
+                <ul class="navbar-nav">
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="../About.html">About Us</a></li>
+                    <li><a href="../index.php/#services">Services</a></li>
+                    <li class="dropdown">
+                        <a>Get Involved</a>
+                        <ul class="dropdown-menu">
+                          <li><a href="../CrueltyReportingClient.html">Report Cruelty</a></li>
+                          <li><a href="../Animals.php">Adopt an Animal</a></li>
+                          <li><a href="../loginForm.php">Donate</a></li>
+                          <li><a href="../communityEngagement(client).php">Volunteer</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../Contact.html">Contact Us</a></li>
+                </ul>
+                
+                <div class="auth-buttons">
+                    <a href="../FE/loginForm.php" style="text-decoration: none;"   class="btn btn-outline">Login / Register</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero-section">
+            <h1 class="hero-title">Animal Intake</h1>
+        
+            <!--BACKGROUND IMAGE FOR THIS SECTION-->
+        </section>
+
+          <section class="intakeOverview">
+            <div class="intakeText">
+                <h2>Our Intake Process</h2>
+                <p>
+                   Our clinic opens its doors to animals from many walks of life.<br> 
+                   Some are surrendered by owners who can no longer provide care, others are rescued from neglectful or abusive environments, and still more are brought in by compassionate members of the community.<br>
+                   Whatever their story, every animal is welcomed with empathy and respect.
+                </p>
+            </div>
+            
+            <div class="intakeImg">
+                <img src="../../Images/kennels1.jpg" alt="kennel4" >
+            </div>
+        </section>
+
+      
+        <section class="intakeOverview textOnly">
+            <div class="intakeText">
+                <p>
+                  Upon arrival, each animal undergoes a thorough medical evaluation by our veterinary team.<br> 
+                  We assess their overall health, treat any immediate concerns, and ensure they receive essential vaccinations.<br> 
+                  Where appropriate, animals are sterilized to promote their long-term well-being and to help control overpopulation in our community.
+                </p>
+            </div>
+            
+
+            
+        </section>
+
+        <section class="intakeOverview">
+            <div class="intakeText">
+                <p>
+                   After treatment, animals are assigned to clean, comfortable kennels where they can rest and recover in a safe environment.<br> 
+                   Once healthy and ready, they are placed on our adoption roster so they can be matched with caring individuals or families eager to give them a permanent, loving home.
+            </div>
+        
+            <div class="intakeImg">
+                <img src="../../Images/catkennel1.jpg" alt="kennel4">
+            </div>
+    </section>
+           
+
+
+   <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Logo and Tagline -->
+      <div class="footer-branding">
+        <img src="../../Images/White Logo.PNG" alt="../../Images/Black Logo.PNG" class="footer-logo" />
+        <p class="tagline">Protecting Animals. Inspiring Compassion.</p>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.php">Home</a></li>
+            <li><a href="../About.html">About Us</a></li>
+            <li><a href="../index.php#services">Services</a></li>
+            <li><a href="../Contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-involved">
+        <h4>Get Involved</h4>
+        <ul>
+            <li><a href="../loginForm.php?action=d">Donate</a></li>
+            <li><a href="../CrueltyReportingClient.html">Report Cruelty</a></li>
+            <li><a href="../Animals.php">Adopt an Animal</a></li>
+            <li><a href="../communityEngagement(client).php#volunteer-application">Apply to Volunteer</a></li>            
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 123 SPCA Lane, Makhanda</li>
+          <li>📞 +27 (0)46 123 4567</li>
+          <li>✉️ info@makhandaspca.org.za</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="../../Images/facebook.png"/></a>
+          <a href="#"><img src="../../Images/insta.png"/></a>
+          <a href="#"><img src="../../Images/twitter.png"/></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Makhanda SPCA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  
+    <script>
+        // JavaScript for navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add video fallback if video doesn't load
+            const video = document.querySelector('.hero-video');
+            video.addEventListener('error', function() {
+                document.querySelector('.video-placeholder').style.zIndex = '-1';
+                document.querySelector('.hero-overlay').style.backgroundColor = 'rgba(0,0,0,0.6)';
+            });
+        });
+    </script>
+
+    </body>
+</html>

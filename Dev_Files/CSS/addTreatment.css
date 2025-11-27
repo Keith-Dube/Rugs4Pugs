@@ -1,0 +1,371 @@
+:root {
+  --primary-color: #4169E1;
+  --secondary-color: #FCA311;
+  --critical-color: #E63946;
+  --light-bg: #f8f9fa;
+  --dark-bg: #212529;
+  --neutral: #E5E5E5;
+  --text-color: #333;
+  --nav-text: #ffffff;
+  --accent: #10b981;
+  --light-gray: #e2e8f0;
+  --medium-gray: #adb5bd;
+  --dark-gray: #64748b;
+  --success: #28a745;
+  --warning: #ffc107;
+  --info: #17a2b8;
+  --sidebar-width: 250px;
+  --sidebar-collapsed: 70px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: var(--sidebar-width);
+  background: linear-gradient(135deg, var(--primary-color), #2a4bbd);
+  color: var(--nav-text);
+  transition: all 0.3s ease;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar.collapsed {
+  width: var(--sidebar-collapsed);
+}
+
+.sidebar-header {
+  padding: 1.5rem 1rem;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-logo {
+  background: transparent;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+}
+
+.logo-img {
+  max-width: 90%;
+  max-height: 90%;
+ 
+}
+
+.sidebar-brand {
+  font-size: 1.2rem;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.sidebar.collapsed .sidebar-brand {
+  display: none;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 1rem 0;
+}
+
+.nav-item {
+  margin-bottom: 0.25rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  color: var(--nav-text);
+  text-decoration: none;
+  transition: all 0.3s;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.nav-link:hover, .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+}
+
+.nav-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav-text {
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.sidebar.collapsed .nav-text {
+  display: none;
+}
+
+.toggle-sidebar {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.toggle-sidebar:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.expanded {
+  margin-left: var(--sidebar-collapsed);
+}
+
+/* Top Header */
+.top-header {
+  background: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header{
+  color:var(--primary-color);
+  font-size:x-large;
+  font-weight: bolder;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.user-details {
+  line-height: 1.3;
+}
+
+.user-name {
+  font-weight: 600;
+}
+
+.user-role {
+  font-size: 0.8rem;
+  color: var(--dark-gray);
+}
+
+.logout-btn {
+  background: var(--light-bg);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.exit-icon{
+  max-width: 60%;
+  max-height: 60%;
+}
+
+.logout-btn:hover {
+  background: var(--light-gray);
+} /*SIDEBAR + MAIN CONTENT ENDS HERE.*/
+
+/* Dashboard Content */
+.dashboard-content {
+  padding: 2rem;
+}
+
+.section-title {
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--light-gray);
+}
+
+.section-title h2 {
+  font-size: 1.8rem;
+  color: var(--dark-bg);
+}
+
+.add-animal-btn {
+  padding: 8px 16px;
+  border: none;
+  background: var(--critical-color) ;
+  color: var(--nav-text);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-btn {
+  padding: 8px 16px;
+  border: none;
+  background: var(--secondary-color) ;
+  color: var(--nav-text);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.grid{
+    display: block;
+    margin: 1rem auto;
+    width: 100%;
+}
+
+label{
+    margin: 1rem auto;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input, select, textarea, button {
+  padding: 0.75rem;
+  border: 1px solid var(--neutral, #ccc);
+  border-radius: 4px;
+  width: 100%;
+  max-width: 100%;
+ 
+}
+
+/* On focus */
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.25);
+}
+
+
+.animal-intake {
+  display: flex;
+  justify-content: center;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;                 /* fallback horizontal center */
+    padding: 2rem;
+    background: #fff;                /* white card background */
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    }
+
+fieldset{
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+legend{
+    color: var(--primary-color);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-actions{
+    margin-top: 1rem;
+    width: auto;
+    gap: 1rem;
+    display: flex;
+}
+
+.checkbox-group {
+  display: flex;          /* place labels side by side */
+  gap: 15px;              /* space between them */
+  margin-top: 5px;        /* optional spacing above */
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;    /* vertically center text with checkbox */
+  gap: 5px;               /* space between checkbox and text */
+}
+
+
+textarea{
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  max-height: 10rem;
+  min-height: 5rem;
+  height: 5rem;
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volunteer Portal – Task Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/Rugs-For-Pugs/Dev_Files/CSS/Vol-tasks.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="../../Images/logo.jpg" alt="SPCA Logo" />
+      <h1>Rugs for Pugs</h1>
+    </div>
+    <nav>
+      <a href="#" class="nav-link">Dashboard</a>
+      <a href="#" class="nav-link active">Tasks</a>
+      <a href="#" class="nav-link">Schedule</a>
+      <a href="#" class="nav-link">Animal Logs</a>
+      <a href="#" class="nav-link">Resources</a>
+    </nav>
+    <div class="sidebar-footer">
+      <small>&copy; 2025 Makhanda SPCA</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h2>Volunteer Tasks</h2>
+      <div class="topbar-actions">
+        <button id="addTaskBtn" class="btn btn-secondary">+ New Task</button>
+      </div>
+    </header>
+
+    <!-- Quick stats -->
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-value" id="statTotal">0</div>
+        <div class="stat-label">Total</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="statOpen">0</div>
+        <div class="stat-label">Open</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="statDueToday">0</div>
+        <div class="stat-label">Due Today</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="statCompleted">0</div>
+        <div class="stat-label">Completed</div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+      <div class="filter-group">
+        <label>Status</label>
+        <select id="filterStatus">
+          <option value="">All</option>
+          <option value="open">Open</option>
+          <option value="in_progress">In Progress</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Priority</label>
+        <select id="filterPriority">
+          <option value="">All</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Due Before</label>
+        <input type="date" id="filterDueBefore" />
+      </div>
+      <div class="filter-group">
+        <label>Search</label>
+        <input type="text" id="filterSearch" placeholder="Search task or animal…" />
+      </div>
+      <div class="filter-actions">
+        <button id="clearFilters" class="btn btn-ghost">Clear</button>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section class="table-wrap">
+      <table class="task-table" id="taskTable" aria-describedby="tableCaption">
+        <caption id="tableCaption" class="sr-only">Volunteer task list with actions</caption>
+        <thead>
+          <tr>
+            <th style="width:3rem;"><input type="checkbox" id="selectAll" aria-label="Select all" /></th>
+            <th>Task</th>
+            <th>Animal</th>
+            <th>Priority</th>
+            <th>Due</th>
+            <th>Status</th>
+            <th style="width:9rem;">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="taskTbody">
+          <!-- rows injected by JS -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Bulk actions -->
+    <section class="bulk-actions" id="bulkActions" hidden>
+      <span id="bulkCount">0 selected</span>
+      <div class="bulk-buttons">
+        <button class="btn btn-secondary" id="bulkComplete">Mark Completed</button>
+        <button class="btn btn-ghost" id="bulkDelete">Delete</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <dialog id="taskModal" class="modal">
+    <form method="dialog" class="modal-box" id="taskForm">
+      <h3 id="modalTitle">New Task</h3>
+
+      <div class="form-grid">
+        <label>
+          <span>Task Title*</span>
+          <input type="text" id="taskTitle" required />
+        </label>
+
+        <label>
+          <span>Related Animal (optional)</span>
+          <input type="text" id="taskAnimal" placeholder="e.g., Rex – Kennel K001" />
+        </label>
+
+        <label>
+          <span>Priority*</span>
+          <select id="taskPriority" required>
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Due Date*</span>
+          <input type="date" id="taskDue" required />
+        </label>
+
+        <label class="full">
+          <span>Description</span>
+          <textarea id="taskDesc" rows="3" placeholder="Details, location, required items…"></textarea>
+        </label>
+
+        <label class="full">
+          <span>Status*</span>
+          <select id="taskStatus" required>
+            <option value="open" selected>Open</option>
+            <option value="in_progress">In Progress</option>
+            <option value="completed">Completed</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-ghost" value="cancel" id="cancelBtn">Cancel</button>
+        <button class="btn btn-secondary" id="saveTaskBtn" value="default">Save</button>
+      </div>
+
+      <input type="hidden" id="editId" />
+    </form>
+  </dialog>
+
+  <script src="volunteer-tasks.js"></script>
+</body>
+</html>

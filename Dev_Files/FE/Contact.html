@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | Rugs for Pugs</title>
+  <link rel="stylesheet" href="../CSS/Contact.css">
+  <link rel="icon" href="../Images/White Logo.PNG" type="image/x-icon">
+
+</head>
+<body>
+
+  <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-and-name">
+                <div class="logo">
+                    <img  src="../Images/Orange Logo.PNG" alt="SPCA Logo" class="logo-img">
+                </div>
+                <div class="navbar-brand">Rugs4Pugs</div>
+            </div>
+            
+            <ul class="navbar-nav">
+                <li><a href="../FE/index.php">Home</a></li>
+                <li><a href="../FE/About.html">About Us</a></li>
+                <li><a href="../FE/index.php/#services">Services</a></li>
+                <li class="dropdown">
+                    <a href="#">Get Involved</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../FE/CrueltyReportingClient.html">Report Cruelty</a></li>
+                        <li><a href="../FE/Animals.php">Adopt an Animal</a></li>
+                        <li><a href="../FE/loginForm.php?action=d">Donate</a></li>
+                        <li><a href="../FE/communityEngagement(client).php">Volunteer</a></li>
+                    </ul>
+                </li>
+                <li><a href="../FE/contact.html">Contact Us</a></li>
+            </ul>
+            
+            <div class="auth-buttons">
+                <a href="../FE/loginForm.php" style="text-decoration: none;"   class="btn btn-outline">Login / Register</a>
+            </div>
+        </div>
+    </nav>
+
+  <section id="hero" class="hero-section">
+    
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="../Videos/Hero-background.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-content">
+      <h1 class="hero-title">Make a Difference Today, One Paw at a Time.</h1>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <section class="contact-section">
+      <h2>Get in Touch with Makhanda SPCA</h2>
+      <p>We'd love to hear from you! Please fill out the form below or use our contact details.</p>
+      <div class="contact-grid">
+        <div class="form-area">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm" action="../BE/contact.php" method="post">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Inquiry about adoption" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div class="info-area">
+          <h3>Our Contact Details</h3>
+          <p><strong>Address:</strong> 123 SPCA Lane, Makhanda, Eastern Cape</p>
+          <p><strong>Phone:</strong> +27 (0)46 123 4567</p>
+          <p><strong>Email:</strong> info@makhandaspca.org.za</p>
+          <p><strong>Hours:</strong> Mon - Fri: 9:00 AM - 4:00 PM</p>
+          <div class="map-placeholder">
+            <!-- <img src="https://placehold.co/400x256/CBD7E1/000?text=Map+Location" alt="Map Placeholder" /> -->
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3333.979076634715!2d26.495664375972645!3d-33.319362473441664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e645ddb58a81999%3A0x626cd8eebd707ce8!2sS.P.C.A%20Grahamstown!5e0!3m2!1sen!2sza!4v1757187415639!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Logo and Tagline -->
+      <div class="footer-branding">
+        <img src="../Images/White Logo.PNG" alt="SPCA Logo" class="footer-logo" />
+        <p class="tagline">Protecting Animals. Inspiring Compassion.</p>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.php#services">Services</a></li>
+            <li><a href="Contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-involved">
+        <h4>Get Involved</h4>
+        <ul>
+            <li><a href="loginForm.php?action=d">Donate</a></li>
+            <li><a href="CrueltyReportingClient.html">Report Cruelty</a></li>
+            <li><a href="Animals.php">Adopt an Animal</a></li>
+            <li><a href="communityEngagement(client).php#volunteer-application">Apply to Volunteer</a></li>            
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 123 SPCA Lane, Makhanda</li>
+          <li>📞 +27 (0)46 123 4567</li>
+          <li>✉️ info@makhandaspca.org.za</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="../Images/facebook.png"/></a>
+          <a href="#"><img src="../Images/insta.png"/></a>
+          <a href="#"><img src="../Images/twitter.png"/></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Makhanda SPCA. All rights reserved.</p>
+    </div>
+  </footer>
+
+</html>
+  
+</body>
+</html>
+

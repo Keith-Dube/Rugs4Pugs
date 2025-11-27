@@ -104,16 +104,18 @@ h2{
 
 .dropdown-menu {
   list-style: none;
-  display: none;
   position: absolute;
   top: 100%;
   left: 0;
   min-width: 160px;
+  max-height: 10rem;
   border-radius: 0 0 6px 6px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   z-index: 1000;
   background-color: var(--primary-color);
+  overflow-y: auto;
 }
+
 
 .dropdown {
   position: relative;
@@ -121,16 +123,33 @@ h2{
 
 .dropdown-menu li {
   width: 100%;
+  list-style: none;
 }
 
 .dropdown-menu a {
   color: white;
   padding: 0.75rem 1rem;
+  text-decoration: none;
   display: block;
+}
+
+#logout-button a:hover{
+   background: var(--critical-color) ;
+
 }
 
 .dropdown-menu a:hover {
   color: var(--neutral);
+}
+
+.add-animal-btn {
+  padding: 8px 16px;
+  border: none;
+  background: var(--critical-color) ;
+  color: var(--nav-text);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 /* Hero */
@@ -176,6 +195,7 @@ h2{
 
 .user-id{
   float: left;
+  display: flex;
 }
 
 .hero-btn.adopt, .hero-btn.report, .hero-btn.donate {
@@ -206,26 +226,44 @@ h2{
 .adoption-history, .donation-history{
   height: 25rem;
   padding: 2rem 1rem 5rem 2rem;
+  width: 75%;
 }
 
 .client-table{
-  width: 75%;
-  text-align: center;
-  border-collapse: collapse;
-  margin: 1rem auto;
-  background-color: var(--neutral);
+  width: auto;
+  border-collapse:collapse;
+  min-width:75%;
+  border-radius: 12px;
+  border: 1px;
+  border-radius: 8px;
 }
 
 .client-table th{
-  background-color: var(--primary-color);
-  text-align: center;
+  position:sticky;
+  top:0;
+  background:var(--secondary-color);
+  color: var(--nav-text);
+  text-align:center;
+  font-size:0.9rem;
+  letter-spacing:.2px;
+  padding:12px 14px;
+  border-bottom:1px solid #e8e8ee;
+  z-index:1;
 }
 
 .client-table td{
+  padding:14px;
+  border-bottom:1px solid #f0f0f4;
+  vertical-align:top;
+  font-size:.95rem;
   text-align: center;
-  border: 1px solid black;
-  padding: 0.5rem 1rem;
 }
+
+
+.client-table tr:hover {
+  background-color: #dce6fa; /* light blue hover */
+}
+
 
 /* Footer */
 .footer {
@@ -236,11 +274,12 @@ h2{
 }
 
 .footer-container {
-  max-width: 1200px;
+  max-width: 90%;
   margin: auto;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 2rem;
+  color: white;
 }
 
 .footer-logo {
@@ -254,6 +293,27 @@ h2{
   font-size: 0.95rem;
   margin-top: 0.5rem;
   max-width: 200px;
+}
+
+.footer-nav ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-nav li,
+.footer-contact li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #fca311;
 }
 
 .footer-involved ul,
@@ -290,8 +350,6 @@ h2{
 .footer-social img {
   width: 24px;
   height: 24px;
-  filter: brightness(0) invert(1);
-  transition: transform 0.3s ease;
 }
 
 .footer-social img:hover {
@@ -304,7 +362,5 @@ h2{
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   font-size: 0.875rem;
   margin-top: 2rem;
+  color: white;
 }
-
-
-

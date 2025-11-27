@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volunteer Portal – Schedule</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/Rugs-For-Pugs/Dev_Files/CSS/vol-schedule.css" >
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="../../Images/logo.jpg" alt="SPCA Logo" />
+      <h1>Rugs for Pugs</h1>
+    </div>
+    <nav>
+      <a href="#" class="nav-link">Dashboard</a>
+      <a href="#" class="nav-link">Tasks</a>
+      <a href="#" class="nav-link active">Schedule</a>
+      <a href="#" class="nav-link">Animal Logs</a>
+      <a href="#" class="nav-link">Resources</a>
+    </nav>
+    <div class="sidebar-footer">
+      <small>&copy; 2025 Makhanda SPCA</small>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header class="topbar">
+      <h2>📅 Volunteer Schedule</h2>
+    </header>
+
+    <section id="volunteer-schedule">
+      <p>Select a shift below and sign up to help:</p>
+
+      <table id="schedule-table" border="1">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Activity</th>
+            <th>Status</th>
+            <th>Sign Up</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-09-05</td>
+            <td>09:00 – 12:00</td>
+            <td>Dog Walking</td>
+            <td>Available</td>
+            <td><button class="signup-btn">Sign Up</button></td>
+          </tr>
+          <tr>
+            <td>2025-09-05</td>
+            <td>13:00 – 16:00</td>
+            <td>Cat Socialization</td>
+            <td>Available</td>
+            <td><button class="signup-btn">Sign Up</button></td>
+          </tr>
+          <tr>
+            <td>2025-09-06</td>
+            <td>09:00 – 11:00</td>
+            <td>Adoption Event</td>
+            <td>Full</td>
+            <td><button class="signup-btn" disabled>Full</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/Rugs-For-Pugs/Dev_Files/JS/volunteer-schedule.js"></script>
+</body>
+</html>

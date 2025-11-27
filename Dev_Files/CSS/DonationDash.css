@@ -1,0 +1,165 @@
+:root {
+  --primary-color: #4169E1;
+  --secondary-color: #FCA311;
+  --light-bg: #ffffff;
+  --dark-bg: #000000;
+  --neutral: #E5E5E5;
+  --text-color: #333;
+  --nav-text: #ffffff;
+}
+
+/* Page Formatting*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+main {
+  grid-column: 2 / 4;        /* columns next to sidebar */
+  grid-row: 1 / 4;           /* span full height */
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  padding: 2rem;
+}
+
+/* Grid Layout */
+body {
+  display: grid; /* Use CSS Grid for overall page layout */
+  grid-template-columns: 250px auto auto; /* 3 columns*/
+  grid-template-rows: repeat(3, 1fr); /* Divide page vertically into 3 equal rows */
+  min-height: 100vh; /* Ensure grid covers the full viewport height */
+  background-color: var(--light-bg); /* Light background color from CSS variable */
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+h2{
+    color: var(--nav-text);
+}
+
+
+
+.admin-header {
+  flex-direction: column;
+  padding: 1rem 2rem;
+  background: var(--light-bg);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 1200%;
+
+}
+
+.admin-header h1{
+    color: var(--primary-color);
+    font-size: 3rem;
+    
+}
+
+/* Sidebar  */
+.sidebar {
+  grid-column: 1 / 2;
+  grid-row: 1 / 4;
+  background-color: var(--primary-color);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  position: sticky;   /* 👈 keeps sidebar stuck */
+  top: 0;             /* 👈 sticks to top */
+  height: 100vh;      /* full viewport height */
+  overflow-y: auto;   /* allow scrolling inside if content too tall */
+}
+
+
+.sidebar-logo {
+  text-align: center;
+}
+
+.sidebar-logo img {
+  width: 80px;
+  margin-top: 10px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.sidebar nav ul li {
+  margin: 10px 0;
+}
+
+.sidebar nav ul li a {
+  text-decoration: none;
+  color: var(--nav-text);
+  padding: 8px 12px;
+  display: block;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.sidebar nav ul li a:hover{
+  background: var(--secondary-color);
+  color: var(--light-bg);
+}
+
+.current-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding: 10px 0;
+  border-top: 1px solid var(--light-bg);
+}
+
+.current-user img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--light-bg);
+}
+
+.current-user p{
+    color: var(--nav-text);
+}
+
+/* Info Cards */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+  justify-items: center;
+}
+
+.info-card {   
+  background: var(--light-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.info-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.info-card p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.current-user{
+    display: flex;
+    gap: 0.75rem;
+}

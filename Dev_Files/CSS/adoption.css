@@ -1,0 +1,441 @@
+:root {
+  --primary-color: #4169E1;
+  --secondary-color: #FCA311;
+  --light-bg: #ffffff;
+  --dark-bg: #000000;
+  --neutral: #E5E5E5;
+  --text-color: #333;
+  --nav-text: #ffffff;
+}
+
+/* Page Formatting*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Navbar */
+/* Navigation bar base styling */
+.navbar {
+  background-color: transparent; 
+  padding: 1rem 2rem;
+  color: var(--nav-text);
+  position: absolute;
+  z-index: 200;
+  width: 100%;
+  left: 0;
+  top: 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.logo-and-name {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 0 0 auto;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navbar items */
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  margin-left: auto; /* Push nav items to far right */
+}
+
+.navbar-nav li {
+  position: relative;
+}
+
+.navbar-nav a {
+  text-decoration: none;
+  color: var(--nav-text);
+  font-weight: 500;
+  font-size: larger;
+  padding: 0.5rem 0.75rem;
+  transition: background 0.3s;
+}
+
+.navbar-nav a:hover {
+  transform: scale(1.05);
+  color: var(--nav-text);
+}
+
+/* Dropdown */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu {
+  list-style: none;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  background-color: var(--light-bg);
+}
+
+.dropdown-menu li {
+  width: 100%;
+}
+
+.dropdown-menu a {
+  color: var(--text-color);
+  padding: 0.75rem 1rem;
+  display: block;
+}
+
+.dropdown-menu a:hover {
+  color: black;
+}
+
+.hero-section {
+  position: relative;
+  height: 95vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url(../Images/Team.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.hero-section h1{
+  color: white;
+}
+
+/* Main Content */
+.main-content {
+  padding: 6rem 2rem 2rem; /* extra padding for navbar overlap */
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Section Headings */
+.adoption-section h2, 
+.adoption-section h3 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.center-text {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Filter Box */
+.filter-box {
+  background-color: var(--neutral);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.filter-item label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.filter-item select,
+.filter-item input,
+.filter-item button {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.filter-item button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.filter-item button:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Animal Cards */
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.animal-card {
+  background: var(--light-bg);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.animal-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.animal-card button {
+  margin-top: 0.5rem;
+  background-color: var(--secondary-color);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.animal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Adoption Process */
+.adoption-process {
+  background-color: var(--neutral);
+  padding: 2rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+}
+
+.adoption-process ol {
+  padding-left: 1.5rem;
+}
+
+.adoption-process li {
+  margin-bottom: 1rem;
+}
+
+.adopt-btn {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.adopt-btn button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.adopt-btn button:hover {
+  background-color: var(--secondary-color);
+}
+
+
+
+/*Footer*/
+.footer {
+  background-color: #4169e1;
+  color: white;
+  padding: 3rem 1.5rem 1rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.footer-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+}
+
+.footer-branding .tagline {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+  max-width: 200px;
+}
+
+.footer-nav ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-nav li,
+.footer-contact li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #fca311;
+}
+
+.footer-social .social-icons a {
+  margin-right: 0.5rem;
+  display: inline-block;
+}
+
+.footer-social img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.875rem;
+  margin-top: 2rem;
+}
+
+/* Tablets and smaller laptops */
+@media (max-width: 992px) {
+  .navbar-nav {
+    gap: 1rem;
+  }
+
+  .animal-card img {
+    height: 150px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  /* Navbar turns into stacked menu */
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .navbar-nav a {
+    padding: 0.75rem 1rem;
+    width: 100%;
+  }
+
+  /* Hero section text smaller */
+  .hero-section h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  /* Filters stack better */
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  /* Cards fit tighter */
+  .animal-card img {
+    height: 140px;
+  }
+}
+
+/* Very Small Screens */
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-section {
+    height: 80vh;
+  }
+
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .animal-card {
+    padding: 0.75rem;
+  }
+
+  .animal-card img {
+    height: 120px;
+  }
+
+  .adoption-process {
+    padding: 1.5rem;
+  }
+
+  .footer {
+    padding: 2rem 1rem;
+  }
+}
